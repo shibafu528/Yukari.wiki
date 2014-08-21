@@ -1,6 +1,23 @@
 Playストアにアップロードしていない、開発ビルドも含みます。  
 大きめの見出しになっている版が、Playストアにアップロードしたものです。
 
+#### 0.142alpha (prototype 140819)
+* friendships/no_retweets/ids, blocks/ids, mutes/users/ids を起動時にロードしミュートの対象に加えるようにした
+* ScreenName選択ヘルパーダイアログの表示を修正
+
+#### 0.141alpha (prototype 140817)
+* Dark Themeの実装が完了
+* intent/tweetでhashtagsオプションを正しく反映できていないバグを修正
+
+#### 0.140alpha (prototype 140816)
+* Intentで開けるツイートURLとして、www.やmobile.が含まれるものも対応した
+* 「FavRTしてから言及」機能を追加
+
+#### 0.139alpha (prototype 140813)
+* フォントファイル破損時の対応処理を追加
+
+#### 0.138alpha (prototype 140809)
+* スクロールロックの動作を改良
 
 #### 0.137alpha (prototype 140808)
 * シングルアカウントTL(Home/Mentions/DM)をタブに追加できるようにした

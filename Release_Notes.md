@@ -10,7 +10,7 @@ Playストアにアップロードしていない、開発ビルドも含みま�
 * intent/tweetでhashtagsオプションを正しく反映できていないバグを修正
 
 #### 0.140alpha (prototype 140816)
-* Intentで開けるツイートURLとして、www.やmobile.が含まれるものも対応した
+* Intentで開けるツイートURLとして、```www.```や```mobile.```が含まれるものも対応した
 * 「FavRTしてから言及」機能を追加
 
 #### 0.139alpha (prototype 140813)

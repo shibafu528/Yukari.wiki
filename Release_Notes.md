@@ -1,6 +1,9 @@
 Playストアにアップロードしていない、開発ビルドも含みます。  
 大きめの見出しになっている版が、Playストアにアップロードしたものです。
 
+#### 0.144alpha (prototype 140823)
+* スクロールロック中の新着カウンタを実装した
+
 #### 0.142alpha (prototype 140819)
 * friendships/no_retweets/ids, blocks/ids, mutes/users/ids を起動時にロードしミュートの対象に加えるようにした
 * ScreenName選択ヘルパーダイアログの表示を修正

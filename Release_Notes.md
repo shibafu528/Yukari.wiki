@@ -1,7 +1,10 @@
 Playストアにアップロードしていない、開発ビルドも含みます。  
 大きめの見出しになっている版が、Playストアにアップロードしたものです。
 
-#### 0.146alpha (prototype 140905)
+#### 0.147alpha (prototype 140906)
+* 受信アカウント カラーラベル機能を実装
+
+## 0.146alpha (prototype 140905)
 * Pixivサムネイル対応
 * ~~Twitpicのサービスが終了するため、サムネイル・ビューア対応を削除した~~ まだアクセスできるためペンディング  
 (<http://blog.twitpic.com/2014/09/twitpic-is-shutting-down/>)

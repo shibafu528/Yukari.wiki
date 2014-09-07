@@ -85,7 +85,7 @@ Playストアにアップロードしていない、開発ビルドも含みま�
 * 基幹サービスのバインドコードの記述部分を変更 (**アプリのほぼ全域が不安定化**)
 
 #### 0.122alpha (prototype 140709)
-* #multipic 制度を実装。
+* ```#multipic```制度を実装。
   * 本ハッシュタグが付いた画像ツイートをStreamで受信した場合、REST APIに問い合わせてextended_entitiesを確認する
   * Yukariからの複数添付アップロード時、本ハッシュタグを自動付加する
 
@@ -115,7 +115,7 @@ Playストアにアップロードしていない、開発ビルドも含みま�
 
 #### 0.115alpha ("L"preview 140629)
 Android Lでのテーマカラー設定や動作の確認を行う目的のビルド  
-Dropboxに置いてある <https://www.dropbox.com/s/j5h0rgg8e4vn04y/Yukari115-L.apk>  
+Dropboxに置いてある <https://www.dropbox.com/s/j5h0rgg8e4vn04y/Yukari115-L.apk>
 * Android Lにおいてテーマカラーをステータス・ナビゲーションバーに適用した
 * Android LにおいてMaterial Designを大雑把に適用した(大雑把すぎて適用できていない部分がそこそこある)
 
@@ -126,7 +126,7 @@ Dropboxに置いてある <https://www.dropbox.com/s/j5h0rgg8e4vn04y/Yukari115-L
   * 現状UserStreamには流れてきていないようだ
 
 #### 0.113alpha (prototype 140622)
-* フォント選択画面を実装した  
+* フォント選択画面を実装した
   * /sdcard/Android/data/shibafu.yukari/files/font/ にttf拡張子のフォントファイルを置くと認識される  
   * 以前のuserfont.ttfを配置する方法で置換を行っているユーザは設定画面を確認し改めて適用する必要がある
   * システムフォント強制の設定はこの画面に移動したため、その機能の利用者も確認が必要

@@ -116,6 +116,7 @@ Playストアにアップロードしていない、開発ビルドも含みま�
 #### 0.115alpha ("L"preview 140629)
 Android Lでのテーマカラー設定や動作の確認を行う目的のビルド  
 Dropboxに置いてある <https://www.dropbox.com/s/j5h0rgg8e4vn04y/Yukari115-L.apk>
+
 * Android Lにおいてテーマカラーをステータス・ナビゲーションバーに適用した
 * Android LにおいてMaterial Designを大雑把に適用した(大雑把すぎて適用できていない部分がそこそこある)
 

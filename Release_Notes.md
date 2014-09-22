@@ -11,10 +11,10 @@ Playストアにアップロードしていない、開発ビルドも含みま�
 * hardwareAccelerated マニフェストオプションを削除
 * UserStreamでのツイート受信をすべて単一のキューに放り込むようにした
 
-## 0.151alpha (prototype 140920)
+#### 0.151alpha (prototype 140920)
 * ユーザアイコンの読み込みスレッド生成を制限した
 
-## 0.150alpha (prototype 140919)
+#### 0.150alpha (prototype 140919)
 * twitpicの存続が決定したので再対応 ~~ﾌｧｯｷﾝﾂｲﾋﾟｸ~~
 
 ## 0.149alpha (prototype 140918)

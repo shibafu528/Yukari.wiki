@@ -1,6 +1,14 @@
 Playストアにアップロードしていない、開発ビルドも含みます。  
 大きめの見出しになっている版が、Playストアにアップロードしたものです。
 
+#### 0.158alpha (prototype 141020)
+* 対応環境においてTwitterとの通信にSPDYを使用するようにした ([source](https://github.com/yusuke/twitter4j/pull/177/files))
+* [d250g2.com](http://d250g2.com)のサムネイル対応
+
+#### 0.157alpha (prototype 141017)
+* twitpic対応を再び削除する準備をした
+* ツイート画面に、入力欄クリア機能を実装した
+
 #### 0.156alpha (prototype 141005)
 * UserStreamでのツイート受信時のUserDB更新を遅延処理化した、これによって受信パフォーマンスが向上
 * 登録しているリスト一覧を表示するとクラッシュするバグを修正

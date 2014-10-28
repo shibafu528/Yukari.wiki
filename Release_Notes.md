@@ -1,6 +1,13 @@
 Playストアにアップロードしていない、開発ビルドも含みます。  
 大きめの見出しになっている版が、Playストアにアップロードしたものです。
 
+#### 0.160alpha (prototype 141028)
+* 表示域拡張オプションを実装した (Android 4.4 or later)
+
+#### 0.159alpha (prototype 141026)
+* ~~twitpic結局消えないのかよ！~~ twitpicを一応参照できるようにした
+* DMパーミッションが不足している場合にメッセージを表示するようにした
+
 #### 0.158alpha (prototype 141020)
 * 対応環境においてTwitterとの通信にSPDYを使用するようにした ([source](https://github.com/yusuke/twitter4j/pull/177/files))
 * [d250g2.com](http://d250g2.com)のサムネイル対応

@@ -11,6 +11,9 @@
 * ニコニコ静画
 * 飯テロ.in
 * Pixiv
+* img.esx.asia
+* d250g2.com
+* totori.dip.jp
 
 #### 動画サイト
 * ニコニコ動画

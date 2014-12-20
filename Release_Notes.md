@@ -1,7 +1,11 @@
 Playストアにアップロードしていない、開発ビルドも含みます。  
 大きめの見出しになっている版が、Playストアにアップロードしたものです。
 
-#### 1.0.0.176 (RC 141200)
+#### 1.0.0.177 (RC2 141221)
+* Limited TLオプションを追加(無尽蔵にRAMを消費しないよう一定以上のツイートを画面から破棄する)  
+参考: ```int limit = tabAccounts.size() * 256 + moreLoadedTimes * 100```
+
+#### 1.0.0.176 (RC 141220)
 * prototype から Release Candidate に昇格
 
 ###### 0.176alpha (prototype 141220)

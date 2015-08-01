@@ -1,7 +1,7 @@
 Playストアにアップロードしていない、開発ビルドも含みます。  
 大きめの見出しになっている版が、Playストアにアップロードしたものです。
 
-#### 1.2.0.227α (rehearsal 150801)
+## 1.2.0.227α (rehearsal 150801)
 * twitter4j 4.0.4にアップデート
 * [#60] TL背景壁紙機能の試験的実装  
   > `/sdcard/Android/data/shibafu.yukari/files/` にファイル名`wallpaper`として画像を配置

@@ -11,3 +11,5 @@ Play Store: <https://play.google.com/store/apps/details?id=shibafu.yukari>
 [[Thumb Compatible]] - サムネイル対応・対応予定一覧です。
 
 [[存在が分かりにくい機能]] - **おすすめ記事！** 存在してるけど分かりにくい機能のピックアップ記事です。
+
+[[プラグインについて]] - 対応しているプラグインのインターフェースや、詳細仕様について記述してあります。

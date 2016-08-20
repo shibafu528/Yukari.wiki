@@ -16,7 +16,7 @@ Playストアにアップロードしていない、開発ビルドも含みま�
 #### 1.3.0.318α (lilium 160805)
 * Yukari Query ソースの追加
     * list : リストTL
-        * 例: `from list:"shibafu528/meet"` → @shibafu528 のリスト「meet」を取得
+        * 例: `from list:"shibafu528/meet"` → `@shibafu528` のリスト「meet」を取得
         * 相手が鍵垢で、特定のアカウントでないと見れない時は `from list:"yukari4a/鍵垢/list名"` のようにする
 
 #### 1.3.0.317α (lilium 160803)

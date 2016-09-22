@@ -1,6 +1,14 @@
 Playストアにアップロードしていない、開発ビルドも含みます。  
 大きめの見出しになっている版が、Playストアにアップロードしたものです。
 
+#### 1.3.0.323α (lilium 160922)
+* twitter4jを takke/support_extended_tweets に差し替え (4.0.5 fork)
+* Extended Tweets表示対応
+* 受信アカウント表示と引用ツイートが重なるバグを修正
+* exvoice
+    * 呼び出し頻出メソッドに対して排他制御を実装 (マルチスレッド由来と思われるトラブルが起きているため)
+    * サブモジュール化して実装を公開しました <https://github.com/shibafu528/yukari-exvoice>
+
 ## 1.3.0.321α (lilium 160820), 1.2.7.321 (prelude 160820)
 * http1.1強制オプションの追加
 

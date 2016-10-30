@@ -9,13 +9,15 @@
 * Lockerz
 * フォト蔵
 * ニコニコ静画
-* 飯テロ.in
 * Pixiv
-* img.esx.asia
 * d250g2.com
 * totori.dip.jp
 * ドイツのトリ(http://600eur.gochiusa.net/)
 * ニジエ
+
+###### 1.3で対応を打ち切ったサービス
+* 飯テロ.in
+* img.esx.asia
 
 #### 動画サイト
 * ニコニコ動画

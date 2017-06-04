@@ -10,4 +10,5 @@ Version | Codename
 1.2 | prelude
 1.3 alpha | lilium
 1.3 | lilium
-2.0 alpha | *
+2.0 alpha | planche
+2.0 | planche

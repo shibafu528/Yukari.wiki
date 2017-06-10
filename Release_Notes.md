@@ -24,7 +24,7 @@ Playストアにアップロードしていない、開発ビルドも含みま�
     * いつも言っているようなプラグインインターフェースでの拡張の話ではなく、これ専用の非公開の内部仕様です。ユーザが拡張できる話ではありません。
     * 一部のローエンド機種で、通常の画像展開処理では正しく表示出来ない場合のためにImageMagickを用いたプラグイン実装を公開しています。  
 Yukariを本版以降に更新してからインストールすれば有効になります。  
-[ダウンロードはこちら](https://www.dropbox.com/s/52wd7n5g4ug29sw/YukariMagickDecoder-1.0.apk?dl=0)。
+ダウンロードはこちら。 [Playストア](https://play.google.com/store/apps/details?id=info.shibafu528.yukari.magickdecoder) [Dropbox(野良APK)](https://www.dropbox.com/s/52wd7n5g4ug29sw/YukariMagickDecoder-1.0.apk?dl=0)
 * メインメニューの選択エフェクトがちょっと変わったけど決定稿ではないです
 
 ## 2.0.0.365 alpha_rev.6 (planche 170423)

@@ -8,6 +8,7 @@ Playストアにアップロードしていない、開発ビルドも含みま�
 * 「aclogで開く」プラグインを設定でオプトアウトできるようにした
 * プロフィールの現在地とURLが空の場合に「－」と表示するようにした
 * Android 4.xで一部画面のボタンのデザインが他と異なるバグの修正
+* exvoiceの更新 (https://github.com/shibafu528/yukari-exvoice/compare/64f4e3b...3b6df41)
 
 ## 2.0.0.370 alpha_rev.8 (planche 170505)
 * 動画を再生しようとするとクラッシュするバグの修正

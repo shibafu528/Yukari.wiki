@@ -1,6 +1,14 @@
 Playストアにアップロードしていない、開発ビルドも含みます。  
 大きめの見出しになっている版が、Playストアにアップロードしたものです。
 
+#### 2.0.2.378 (planche 170911)
+* 通知SEの差し替え機能  
+  パワーユーザ向けなのでGUIなしです、所定のパスにファイルを置いてアプリを再起動してください。  
+  普通によく見る通知音選択リストとか使いたい一般ユーザは公式アカウントに要望をください。
+    * リプライ/ダイレクトメッセージ通知 `/sdcard/Android/data/shibafu.yukari/files/se_reply.wav`
+    * リツイート通知 `/sdcard/Android/data/shibafu.yukari/files/se_retweet.wav`
+    * お気に入り通知 `/sdcard/Android/data/shibafu.yukari/files/se_favorite.wav`
+
 ## 2.0.1.374 (planche 170730)
 * クイック引用設定の動作仕様を変更 (**従来とは真逆です！！**)
     * 2.0.0まで: 短押し=引用方法を選択, 長押し=設定で選んだ引用方法でツイート画面を開く

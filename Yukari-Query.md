@@ -65,6 +65,9 @@ from all
 ##### エイリアス
 `*` `local` `stream`
 
+##### 対応サービス
+全て
+
 ##### 説明
 Yukariでストリーミング受信した、全てのツイートを対象とするソースです。ただしバグがあり、他のソースと併用した場合、このソースからは何も得られません。
 
@@ -77,6 +80,9 @@ from home:"screenName"
 
 ##### 引数
 * `screenName` 受信アカウントのScreenName。(@不要)
+
+##### 対応サービス
+Twitter, Mastodon (2.1.0.440〜)
 
 ##### 説明
 ホームタイムライン (statuses/home_timeline) を受信し、対象とするソースです。
@@ -94,6 +100,9 @@ from mention:"screenName"
 ##### エイリアス
 `mentions` `reply` `replies`
 
+##### 対応サービス
+Twitter, Mastodon (2.1.0.440〜)
+
 ##### 説明
 メンション一覧 (statuses/mentions_timeline) を受信し、対象とするソースです。
 
@@ -108,6 +117,9 @@ from user:"receiver/target"
 ##### 引数
 * `receiver` 受信アカウントのScreenName。省略可能。
 * `target` 対象アカウントのScreenName。
+
+##### 対応サービス
+Twitter (1.2.3.265〜)
 
 ##### 説明
 ユーザータイムライン (statuses/user_timeline) を受信し、対象とするソースです。  

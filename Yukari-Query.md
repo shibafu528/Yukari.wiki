@@ -68,6 +68,8 @@ from all
 ##### 説明
 Yukariでストリーミング受信した、全てのツイートを対象とするソースです。ただしバグがあり、他のソースと併用した場合、このソースからは何も得られません。
 
+----
+
 ### home
 ```
 from home:"screenName"
@@ -78,6 +80,8 @@ from home:"screenName"
 
 ##### 説明
 ホームタイムライン (statuses/home_timeline) を受信し、対象とするソースです。
+
+----
 
 ### mention
 ```
@@ -92,6 +96,8 @@ from mention:"screenName"
 
 ##### 説明
 メンション一覧 (statuses/mentions_timeline) を受信し、対象とするソースです。
+
+----
 
 ### user
 ```

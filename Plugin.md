@@ -39,7 +39,7 @@ Yukari では現状は対応していません。このインターフェース�
 Yukari ではmruby 1.3とPluggaloidの移植版をNDKライブラリとしてビルドし、サブシステムとして動作するようになっています。  
 プラグインの実装にあたっては、以下の情報を参考にして下さい。
 
-* [About](https://bitbucket.org/shibafu528/yukari-for-android/wiki/Plugin/Pluggaloid/About)
-* [イベント一覧](https://bitbucket.org/shibafu528/yukari-for-android/wiki/Plugin/Pluggaloid/Events)
-* [DSL](https://bitbucket.org/shibafu528/yukari-for-android/wiki/Plugin/Pluggaloid/DSL)
-* [サンプル](https://bitbucket.org/shibafu528/yukari-for-android/wiki/Plugin/Pluggaloid/Samples)
+* [[About|Plugin_About]]
+* [[イベント一覧|Plugin_Events]]
+* [[DSL|Plugin_DSL]]
+* [[サンプル|Plugin_Samples]]

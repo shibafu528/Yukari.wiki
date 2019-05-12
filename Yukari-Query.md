@@ -1,7 +1,7 @@
 Yukari Query Reference
 =======
 
-本稿は、**Yukari 2.1.0.1792-dev** 準拠です。  
+本稿は、**Yukari 2.1.0.1853-dev** 準拠です。  
 これ以降の更新によって、新規文法の追加や既存文法の引数や動作仕様の変更、非推奨化、削除などが行われている可能性にご注意下さい。
 
 
@@ -119,7 +119,7 @@ from user:"receiver/target"
 * `target` 対象アカウントのScreenName。
 
 ##### 対応サービス
-Twitter (1.2.3.265〜)
+Twitter (1.2.3.265〜), Mastodon (2.1.0.1853〜)
 
 ##### 説明
 ユーザータイムライン (statuses/user_timeline) を受信し、対象とするソースです。  

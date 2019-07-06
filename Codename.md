@@ -13,3 +13,4 @@
 | 2.0 alpha | planche |
 | 2.0 | planche |
 | 2.1 | linkage |
+| 3.0 | linkage |

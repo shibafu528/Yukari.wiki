@@ -1,6 +1,13 @@
 Playストアにアップロードしていない、開発ビルドも含みます。  
 大きめの見出しになっている版が、Playストアにアップロードしたものです。
 
+## 3.0.0.2064 (linkage 190711 81eb56f)
+#### Yukari 2.0.12 からの変更
+* https://github.com/shibafu528/Yukari/wiki/3.0.0
+
+#### Yukari 3.0.0.1958-dev からの変更
+* 自分が発言したStatusがRT/BTされた場合に、代表アカウントが発言元に設定されないバグの修正
+
 #### 3.0.0.1958-dev (linkage 190711 ddbf3c0)
 Yukari 3.0.0 linkage リリース候補版
 * [#248][Twitter] Twitter for Androidと連携して認証する機能を削除

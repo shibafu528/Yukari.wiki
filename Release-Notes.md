@@ -1,6 +1,11 @@
 Playストアにアップロードしていない、開発ビルドも含みます。  
 大きめの見出しになっている版が、Playストアにアップロードしたものです。
 
+#### 3.0.1.2068-dev (linkage 190714 534f4d1)
+* [#258][Twitter] ブックマークが削除できない不具合の修正
+* [#259][Twitter] 検索結果をID降順ソートしてからLoadMarker(more行)を生成する
+* [Mastodon] CW設定されたトゥートの中にTwitter引用が含まれている場合、自動展開しないようにした
+
 ## 3.0.0.2064 (linkage 190711 81eb56f)
 #### Yukari 2.0.12 からの変更
 * https://github.com/shibafu528/Yukari/wiki/3.0.0

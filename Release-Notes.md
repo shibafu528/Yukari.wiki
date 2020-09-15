@@ -5,6 +5,7 @@ Playストアにアップロードしていない、開発ビルドも含みま�
 * [#282] yukari-exvoiceの更新
   * [mruby-mix](https://github.com/shibafu528/mruby-mix) をmikutter互換ランタイムとして導入
   * compose spellに対応
+  * プラグインのディレクトリ管理に対応
 
 #### 3.0.5.2134 (linkage 200829 7f42e7b)
 * yukari-exvoiceの更新

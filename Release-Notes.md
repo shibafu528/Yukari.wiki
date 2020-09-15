@@ -1,6 +1,11 @@
 Playストアにアップロードしていない、開発ビルドも含みます。  
 大きめの見出しになっている版が、Playストアにアップロードしたものです。
 
+#### 3.0.5.2139 (linkage 200915 7fca61e)
+* [#282] yukari-exvoiceの更新
+  * [mruby-mix](https://github.com/shibafu528/mruby-mix) をmikutter互換ランタイムとして導入
+  * compose spellに対応
+
 #### 3.0.5.2134 (linkage 200829 7f42e7b)
 * yukari-exvoiceの更新
   * mruby 1.2 (1.3-dev) → 2.1.2 になりました

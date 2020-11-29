@@ -1,6 +1,14 @@
 Playストアにアップロードしていない、開発ビルドも含みます。  
 大きめの見出しになっている版が、Playストアにアップロードしたものです。
 
+#### 3.0.5.2146 (linkage 201129 46a1cc7)
+* targetSdkVersion = 29 (Android 10) に更新
+* Android 5.0以上で設定のインポート・エクスポートを使う際、設定ファイルを読み書きするフォルダをユーザが選ぶ方式に変更
+  * Android 10以上のScoped storage対応のための仕様変更
+  * Anrroid 4.4以下の場合は従来通り `/sdcard/Yukari4a` が決め打ちで使用されます
+* [GalleryMultiPicker](https://github.com/shibafu528/GalleryMultiPicker) をAndroid 10対応版に更新
+  * 画像添付画面を開いた時、Android 10以上の場合ちょっとリストがちらつきますが仕様です
+
 #### 3.0.5.2139 (linkage 200915 7fca61e)
 * [#282] yukari-exvoiceの更新
   * [mruby-mix](https://github.com/shibafu528/mruby-mix) をmikutter互換ランタイムとして導入

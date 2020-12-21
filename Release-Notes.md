@@ -1,6 +1,25 @@
 Playストアにアップロードしていない、開発ビルドも含みます。  
 大きめの見出しになっている版が、Playストアにアップロードしたものです。
 
+## 3.0.5.2156 (linkage 201222 6aafcc4)
+このバージョンでは、Android 10までの仕様変更等に追従しています。Pixel 3 / Android 10、Pixel 3a / Android 11で動作確認済。  
+(来年もバグ修正を出したければ、Android 11との互換性チェックを終えないといけない……)
+
+#### 3.0.4からの変更点 (Playストア版ユーザ向け)
+* Android 5.0以上で設定のインポート・エクスポートを使う際、設定ファイルを読み書きするフォルダをユーザが選ぶ方式に変更
+  * Android 10以上のScoped storage対応のための仕様変更
+  * Anrroid 4.4以下の場合は従来通り `/sdcard/Yukari4a` が決め打ちで使用されます
+* [GalleryMultiPicker](https://github.com/shibafu528/GalleryMultiPicker) をAndroid 10対応版に更新
+  * 画像添付画面を開いた時、Android 10以上の場合ちょっとリストがちらつきますが仕様です
+* [#121] Yukari; MagickDecoderとの連携用コードを削除
+* プラグインエンジンに使用しているmrubyをver.2.1.2に更新
+  * [mruby-mix](https://github.com/shibafu528/mruby-mix) をmikutter互換ランタイムとして導入
+  * compose spellに対応
+  * プラグインのディレクトリ管理に対応
+
+#### このビルドでの変更点 (Nextユーザ向け)
+* [Twitter] 一部アカウントのツイートを表示しようとした時にNullPointerExceptionで落ちるのを修正
+
 #### 3.0.5.2155 (linkage 201220 356e63b)
 * ブックマーク周りのコードの一部を書き直した
   * ブックマークという単語も、TwitterとMastodonの両方でそれぞれのサービスの機能名とかぶってるからやめたいですね……

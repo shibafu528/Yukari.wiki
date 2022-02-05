@@ -2,6 +2,7 @@ Playストアにアップロードしていない、開発ビルドも含みま�
 大きめの見出しになっている版が、Playストアにアップロードしたものです。
 
 #### 3.0.7.2167 (linkage 220205 8af4a0d)
+バージョン3.0.8にするつもりが忘れたままビルドしてしまったらしい。
 * [Mastodon] 返信する時、返信先の公開範囲が継承されていないバグを修正 (#288)
   * Thanks [@ahiru@social.mikutter.hachune.net](https://social.mikutter.hachune.net/@ahiru)!
 * yukari-exvoice 20211121.073240

@@ -1,6 +1,17 @@
 Playストアにアップロードしていない、開発ビルドも含みます。  
 大きめの見出しになっている版が、Playストアにアップロードしたものです。
 
+#### next
+* ツイート詳細画面のリンクメニューを下寄せにできないバグの修正 (#296)
+* 内部改善
+  * Android Gradle Plugin 4.2.2 → 7.1.3
+  * Play services 11.4.0 → 17.6.0
+  * GalleryMultiPicker 2.2.0 → 3.0.0
+  * Robolectric 4.3 → 4.8.1
+  * com.android.tools:desugar_jdk_libs 1.1.5
+  * Lightweight Streaming API → 削除
+  * ThreeTenABP → 削除
+
 #### 3.1.2.2223 (mirage 220507 ad6c094)
 * 画像キャッシュ容量の初期値をアイコン、ピクチャ、プレビューそれぞれ32MBに引き上げ
   * 自分で変更したことがある場合、既存の設定は変更されません。変更したことがない人も、これを機に設定の見直しをおすすめします。

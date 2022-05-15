@@ -1,6 +1,20 @@
 Playストアにアップロードしていない、開発ビルドも含みます。  
 大きめの見出しになっている版が、Playストアにアップロードしたものです。
 
+#### 3.1.2.2267 (mirage 220515 e6aec87)
+* 設定インポートでデータベースが破壊される場合がある重大なバグを修正 (#240)
+  * インポートして動いているように見えても壊れている場合があります。
+* プライマリアカウントによって受信アカウントが上書きされたトゥートに対してふぁぼ等の操作ができなくなるバグを修正 (#299)
+* ブックマーク修復が常に全てエラーで終わるバグを修正
+* ハッシュタグリンクをクリックした時のメニューの出し方を変更
+* 内部改善
+  * androidx.appcompat:appcompat:1.4.1
+  * androidx.exifinterface:exifinterface:1.3.3
+  * androidx.constraintlayout:constraintlayout:2.1.3
+  * com.github.permissions-dispatcher:permissionsdispatcher:4.9.2
+  * com.davemorrissey.labs:subsampling-scale-image-view-androidx:3.10.0
+  * ButterKnife → 削除
+
 #### 3.1.2.2232 (mirage 220511 e97bbc1)
 ライブラリを大幅に更新する前の準備ビルド
 

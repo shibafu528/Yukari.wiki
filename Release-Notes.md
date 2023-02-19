@@ -4,7 +4,7 @@ Playストアにアップロードしていない、開発ビルドも含みま�
 #### 3.1.4.2425 (mirage 230219 8696617)
 * 内部コードの大幅なリファクタリングを実施 (#307)
 * [Mastodon] アプリ終了処理の高速化 (#210)
-* [Mastodon] listソースに対応 (#328)
+* [Mastodon] YukariQuery listソースに対応 (#328)
   * Thanks [@yufushiro](https://github.com/yufushiro)
   * `list:"yourname@domain/id"` で取得可能。`id` にはWebUIのアドレス欄等で確認できる数値を入れる。
   * ストリーミングは非対応。

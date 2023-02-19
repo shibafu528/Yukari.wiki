@@ -1,6 +1,12 @@
 Playストアにアップロードしていない、開発ビルドも含みます。  
 大きめの見出しになっている版が、Playストアにアップロードしたものです。
 
+#### 3.1.4.2425 (mirage 230219 8696617)
+* [Mastodon] listソースに対応。 (Thanks [@yufushiro](https://github.com/yufushiro))
+  * `list:"yourname@domain/id"` で取得可能。`id` にはWebUIのアドレス欄等で確認できる数値を入れる。
+  * ストリーミングは非対応。
+* [Mastodon] アプリ終了処理の高速化 (#210)
+
 ## 3.1.3.2373 (mirage 220910 b5720f9)
 * Playストアリリースのためにリビルド。
 

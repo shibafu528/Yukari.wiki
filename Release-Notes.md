@@ -1,6 +1,17 @@
 Playストアにアップロードしていない、開発ビルドも含みます。  
 大きめの見出しになっている版が、Playストアにアップロードしたものです。
 
+#### 3.1.4.2469 (mirage 230928 5a99fca)
+* About画面の表現とレイアウトの修正 ([#333](https://github.com/shibafu528/Yukari/issues/333), [#336](https://github.com/shibafu528/Yukari/pull/336))
+  * Thanks [@ahiru@social.mikutter.hachune.net](https://social.mikutter.hachune.net/@ahiru)!
+* 設定 > プラグインエンジン > プラグインについて のリンクが切れていたのを修正 ([#337](https://github.com/shibafu528/Yukari/pull/337))
+  * Thanks [@ahiru@social.mikutter.hachune.net](https://social.mikutter.hachune.net/@ahiru)!
+* 「http1.1を優先使用」と「IPv6を無効化」を廃止 ([#335](https://github.com/shibafu528/Yukari/pull/335))
+* Twilogへのリンクを削除
+* ユーザー情報に反応するTwiccaプラグイン (`jp.r246.twicca.ACTION_SHOW_USER`) のサポートを削除
+* メインメニューのカスタマイズ機能を削除
+* サムネイルのモザイク加工が有効な時、メモリキャッシュから取得したモザイク加工対象の画像を加工せずそのまま表示していたバグを修正
+
 #### 3.1.4.2457 (mirage 230926 cf476e2)
 * Twitterアカウントの新規ログインを封鎖
   * そもそもAPIが止められているので出来ないんですが。

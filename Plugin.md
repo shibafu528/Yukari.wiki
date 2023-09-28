@@ -7,7 +7,7 @@
 
 ## Yukari で使用できるプラグインについて
 
-Yukari では「twiccaプラグイン」「Twitter Intentプラグイン」「Pluggaloidプラグイン」に対応しています。  
+Yukari では「twiccaプラグイン」「Pluggaloidプラグイン」に対応しています。  
 それぞれについて、簡単に説明します。
 
 #### twiccaプラグイン

@@ -1,6 +1,15 @@
 Playストアにアップロードしていない、開発ビルドも含みます。  
 大きめの見出しになっている版が、Playストアにアップロードしたものです。
 
+#### 3.1.4.2481 (mirage 231007 709d27a)
+* [Twitter] APIレートリミットステータス画面を削除
+* [Twitter] ブックマークの修復画面を削除
+* [Mastodon] ユーザーカラーラベル設定を追加
+  * Twitter時代と同じで、設定したい相手のプロフィール画面を開いてサブメニュー内の「カラーラベルを設定」から設定可能
+* ライブラリの更新
+  * jsoup 1.16.1
+  * okhttp 3.14.9
+
 #### 3.1.4.2469 (mirage 230928 5a99fca)
 * About画面の表現とレイアウトの修正 ([#333](https://github.com/shibafu528/Yukari/issues/333), [#336](https://github.com/shibafu528/Yukari/pull/336))
   * Thanks [@ahiru@social.mikutter.hachune.net](https://social.mikutter.hachune.net/@ahiru)!

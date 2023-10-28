@@ -1,6 +1,9 @@
 Playストアにアップロードしていない、開発ビルドも含みます。  
 大きめの見出しになっている版が、Playストアにアップロードしたものです。
 
+#### 3.1.5.2505 (mirage 231029 88c3e01)
+* [Mastodon] 通知タブをリロードすると同じ内容の行が増殖するバグの修正 ([#346](https://github.com/shibafu528/Yukari/issues/346))
+
 #### 3.1.5.2504 (mirage 231028 135f5c4)
 * [Mastodon] 通知タブ、notificationソースを追加 ([#340](https://github.com/shibafu528/Yukari/issues/340), [#342](https://github.com/shibafu528/Yukari/pull/342))
   * アップデート後、従来のHistoryタブが通知タブに差し替わります。

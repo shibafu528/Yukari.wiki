@@ -1,6 +1,13 @@
 Playストアにアップロードしていない、開発ビルドも含みます。  
 大きめの見出しになっている版が、Playストアにアップロードしたものです。
 
+#### 3.1.5.2504 (mirage 231028 135f5c4)
+* [Mastodon] 通知タブ、notificationソースを追加 ([#340](https://github.com/shibafu528/Yukari/issues/340), [#342](https://github.com/shibafu528/Yukari/pull/342))
+  * アップデート後、従来のHistoryタブが通知タブに差し替わります。
+  * Yukari Queryでの使用例は[#342](https://github.com/shibafu528/Yukari/pull/342)を参照してください。
+* ニコニコ動画のサムネイルが表示できなくなっていたのを修正
+  * たぶん3DS向けAPIが死んだからです
+
 #### 3.1.5.2493 (mirage 231020 c9bfe3b)
 * 画像インメモリキャッシュのサイズを8MB固定から、端末スペックに応じて8〜32MBで可変にした
   * もう少し盛ってもいいかなとは思う

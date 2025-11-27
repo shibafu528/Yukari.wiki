@@ -15,3 +15,4 @@
 | 2.1 | linkage |
 | 3.0 | linkage |
 | 3.1 | mirage |
+| 3.2 | memento |
